@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Raid Weak
+## Notes: 하이잘 산, 지하굴, 오닉시아 공격대 모집 게시판. /공대모집 또는 /raidweak
+## Version: 0.9.8
+## OptionalDeps: EllesmereUI
+## SavedVariablesPerCharacter: RaidWeakDB
+Classify.lua
+Listings.lua
+Sources.lua
+Window.lua
+Minimap.lua
