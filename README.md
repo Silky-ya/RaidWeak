@@ -1,5 +1,5 @@
 # RaidWeak
-와우 포에버 공격대 모집 애드온 · 하이잘 산, 지하굴, 오닉시아
+와우 포에버 공격대 모집 애드온
 
 **0.9.8 개발판** · [설치 ZIP 받기](https://raw.githubusercontent.com/Silky-ya/RaidWeak/main/downloads/RaidWeak-0.9.8.zip) · [한국어 사용 설명서](RaidWeak/README-ko.txt)
 
